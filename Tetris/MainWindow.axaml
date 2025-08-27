@@ -10,9 +10,30 @@
     Height="650"
     d:DesignHeight="450"
     d:DesignWidth="300"
+    CanResize="False"
     mc:Ignorable="d">
-    <Grid RowDefinitions="30,*">
+    <Grid RowDefinitions="30,*, 60">
         <TextBlock Text="{Binding ElementName=Container, Path=Scope, StringFormat='得分:{0}'}" />
-        <u:GameContainer Name="Container" Grid.Row="1" />
+        <Panel Grid.Row="1">
+            <Border
+                Padding="2"
+                BorderBrush="Black"
+                BorderThickness="1">
+                <Border
+                    Width="260"
+                    Height="500"
+                    Padding="2"
+                    Background="#9EAD86"
+                    BorderBrush="Black"
+                    BorderThickness="2">
+                    <u:GameContainer Name="Container" />
+                </Border>
+            </Border>
+        </Panel>
+        <StackPanel Grid.Row="2" Orientation="Vertical">
+            <TextBlock Text="空格键开始游戏" />
+            <TextBlock Text="方向键左右下调整位置" />
+            <TextBlock Text="方向键上变换形状" />
+        </StackPanel>
     </Grid>
 </Window>

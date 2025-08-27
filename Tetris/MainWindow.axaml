@@ -1,0 +1,18 @@
+<Window
+    x:Class="Tetris.MainWindow"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:u="using:Tetris"
+    Title="Tetris"
+    Width="300"
+    Height="650"
+    d:DesignHeight="450"
+    d:DesignWidth="300"
+    mc:Ignorable="d">
+    <Grid RowDefinitions="30,*">
+        <TextBlock Text="{Binding ElementName=Container, Path=Scope, StringFormat='得分:{0}'}" />
+        <u:GameContainer Name="Container" Grid.Row="1" />
+    </Grid>
+</Window>
